@@ -1,0 +1,9 @@
+item_id,subsystem,part_family,estimate_quantity,source_status,authority,notes
+CAR-BOM-001,bells,cast_bronze_bells,estimate_rank,pending_foundry_review,pending_measurement,"Bell count profile weights alloy and tuning are not specified in L1."
+CAR-BOM-002,keyboard,baton_keyboard,estimate_one_console,pending_design,pending_measurement,"Baton spacing travel and spring feel pending ergonomic/action mule."
+CAR-BOM-003,keyboard,pedal_keyboard,estimate_one_pedalboard,pending_design,pending_measurement,"Pedal leverage and coupling to larger bells pending action study."
+CAR-BOM-004,transmission,wires_trackers_guides,estimate_as_needed,pending_design,pending_measurement,"Transmission path length routing adjusters and guide spacing pending layout."
+CAR-BOM-005,clappers,external_clapper_assemblies,estimate_one_per_bell,pending_design,pending_measurement,"Clapper mass material pivot clearance and strike point pending expert review."
+CAR-BOM-006,action,return_springs_and_adjusters,estimate_as_needed,pending_design,pending_measurement,"Used to control slack rebound and lost motion; values pending mule."
+CAR-BOM-007,frame,tower_or_support_frame,estimate_one_system,pending_engineering,pending_measurement,"Structural design and safety review required before any build claim."
+CAR-BOM-008,maintenance,inspection_access_and_safety_hardware,estimate_as_needed,pending_engineering,pending_measurement,"Access routes guards and service points pending tower/frame design."

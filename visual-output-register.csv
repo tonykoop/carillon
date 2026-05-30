@@ -1,0 +1,9 @@
+artifact_id,path,artifact_kind,role,authority,derived_from,dimension_claim,review_status,notes
+CAR-README-001,README.md,packet_readme,readiness_boundary,concept_only,,none,self_checked,"Declares L1 concept status and blocks build-ready claims."
+CAR-DESIGN-001,design.md,design_brief,mechanism_scaffold,concept_only,,none,self_checked,"Mechanism and parametric intent only; contains no bell dimensions tuning values transmission lengths CAD geometry or DXF coordinates."
+CAR-BOM-001,bom.csv,bom_table,parts_family_estimate,pending_measurement,design.md,estimate_labels_only,self_checked,"Estimated part families only; all physical specifications remain pending."
+CAR-CAD-LOG-001,cad/mcp-session-log.md,provenance_log,mcp_log,concept_only,decision-record.md,none,self_checked,"Documents that no MCP CAD image or creative-tool session produced artifacts."
+CAR-DECISION-001,decision-record.md,decision_record,open_questions,concept_only,docs/plans/2026-05-30-round7/codex-new-carillon.md,none,self_checked,"Records qmd Step 0 behavior carillon mechanism decisions and measurement gates."
+CAR-CAD-PLAN-001,cad/carillon-action.scad,cad_source_planned,future_parametric_cad,pending_measurement,design.md,planned_missing_artifact,unreviewed,"Future action-layout CAD only; not present and not implied by this L1 packet."
+CAR-DXF-PLAN-001,drawings/transmission-layout.dxf,dxf_export_planned,future_transmission_template,pending_measurement,CAR-CAD-PLAN-001,planned_missing_artifact,unreviewed,"Future DXF only after measured keyboard action transmission and clapper geometry exist."
+CAR-TABLE-PLAN-001,tables/bell-register.csv,design_table_planned,future_bell_register,pending_measurement,design.md,planned_missing_artifact,unreviewed,"Future foundry or measured bell register; no tuning partial or bell-profile numbers are supplied."
