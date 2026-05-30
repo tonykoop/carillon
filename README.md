@@ -2,7 +2,7 @@
 
 # Carillon
 
-Status: L2 V5 build-packet candidate
+Status: L3-candidate V5 packet (deepened: protocols, tolerances, assembly, FMEA)...
 
 This repository is a V5 L2 build-packet candidate for a carillon: a set of tuned bronze tower bells played from a baton-and-pedal keyboard through mechanical transmission to external clappers.
 
