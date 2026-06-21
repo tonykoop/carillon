@@ -76,7 +76,7 @@ carillonSymbolicModel = <|
    "deliveredStrikeEnergy" -> deliveredStrikeEnergy[clapperMassEstimate, clapperVelocityEstimate, actionEfficiencyEstimate]
    |>;
 
-Manipulate[
+carillonExplorer = Manipulate[
  Column[{
    Style["Carillon estimate-only bell/action relationships", Bold],
    "All controls are placeholders pending measurement, not fabrication authority.",
