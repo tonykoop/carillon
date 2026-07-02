@@ -2,7 +2,7 @@
 
 # Assembly Sequence
 
-Status: L3-candidate planning sequence. This is an order-of-operations and jig
+Status: L2 (deepened, not promoted) planning sequence. This is an order-of-operations and jig
 plan only; it is not a fabrication release.
 
 ## Phase 0 - Evidence Setup

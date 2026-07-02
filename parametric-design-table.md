@@ -2,7 +2,7 @@
 
 # Parametric Design Table
 
-Status: L3-candidate symbolic table. Relationships below are symbolic only.
+Status: L2 (deepened, not promoted) symbolic table. Relationships below are symbolic only.
 No absolute dimensions, frequencies, loads, masses, clearances, or tuning values
 are supplied.
 

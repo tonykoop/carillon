@@ -1,0 +1,7 @@
+check_id,area,target,method,tolerance,measured,result,action
+VAL-001,Baton action mule,"travel, return behavior, lost motion, player-control feel",TBD,TBD,TBD,TBD,"Revise baton linkage/adjusters — see measurement-and-validation-protocol.md"
+VAL-002,Pedal action mule,"leverage, coupling force, return behavior",TBD,TBD,TBD,TBD,"Revise pedal coupling — see measurement-and-validation-protocol.md"
+VAL-003,Transmission routing,"guide spacing, service access, slack-adjustment method",TBD,TBD,TBD,TBD,"Revise routing/guide layout"
+VAL-004,Clapper motion mockup,"strike clearance, rebound, no-rest-against-bell behavior",TBD,TBD,TBD,TBD,"Revise clapper mass/pivot/spring"
+VAL-005,Bell register (specialist gate),"bell count, profile, partial frequencies, foundry record",TBD,TBD,TBD,TBD,"Do not proceed to CAD/DXF until foundry/tuner signoff — see bom.csv CAR-BOM-011"
+VAL-006,Tower/frame (engineering gate),"structural load path, lifting plan, weather exposure, service access",TBD,TBD,TBD,TBD,"Do not fabricate frame until structural engineering review — see bom.csv CAR-BOM-012"

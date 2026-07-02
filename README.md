@@ -2,7 +2,7 @@
 
 # Carillon
 
-Status: L3-candidate V5 packet (deepened: protocols, tolerances, assembly, FMEA)...
+Status: L2 V5 build-packet candidate (deepened: protocols, tolerances, assembly, FMEA — held at L2, not promoted, pending bell/foundry and tower/frame engineering authority)
 
 This repository is a V5 L2 build-packet candidate for a carillon: a set of tuned bronze tower bells played from a baton-and-pedal keyboard through mechanical transmission to external clappers.
 
@@ -16,6 +16,15 @@ This packet is organized for review and prototype planning, not fabrication. It 
 - `visual-output-register.csv` - V5 authority register; every row is concept-only or pending measurement.
 - `cad/mcp-session-log.md` - provenance stub; no MCP or CAD session was run.
 - `decision-record.md` - qmd Step 0, decisions, open questions, and promotion gates.
+- `parametric-design-table.md`, `measurement-and-validation-protocol.md`,
+  `tolerance-and-fit-analysis.md`, `subsystem-interface-spec.md`,
+  `assembly-sequence.md`, `risk-FMEA.md` - deepened L2 review surfaces
+  (symbolic relationships only; no absolute dimensions, loads, or tuning values).
+- `sourcing.csv`, `validation.csv`, `risks.md`, `drawing-brief.md` - V5 baseline
+  packet tables; thin pointers into the deepened docs above, all
+  TBD/pending_measurement.
+- `evolution/` - evolution-pipeline Stage 0 intake of the current concept-level
+  design docs (no CAD master exists yet; Gate A not started).
 
 ## L2 Review Scope
 

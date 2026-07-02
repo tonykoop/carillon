@@ -2,7 +2,7 @@
 
 # Tolerance And Fit Analysis
 
-Status: L3-candidate open-question analysis. All fits, clearances, travels, and
+Status: L2 (deepened, not promoted) open-question analysis. All fits, clearances, travels, and
 tolerances are `pending_measurement`; this document intentionally supplies no
 fabrication numbers.
 

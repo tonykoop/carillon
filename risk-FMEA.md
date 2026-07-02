@@ -2,7 +2,7 @@
 
 # Risk FMEA
 
-Status: L3-candidate qualitative FMEA. Severity, occurrence, and detection are
+Status: L2 (deepened, not promoted) qualitative FMEA. Severity, occurrence, and detection are
 qualitative only; no numeric ratings are claimed.
 
 | id | subsystem | failure mode | effect | current controls | next validation |
