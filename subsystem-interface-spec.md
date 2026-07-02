@@ -2,7 +2,7 @@
 
 # Subsystem Interface Spec
 
-Status: L3-candidate interface specification. All interface values are symbolic
+Status: L2 (deepened, not promoted) interface specification. All interface values are symbolic
 or `pending_measurement`.
 
 ## Interface Map

@@ -1,0 +1,43 @@
+{
+  "product": "carillon",
+  "pipeline": "studiopipeline:evolution-pipeline",
+  "stage": "0-intake",
+  "master_revision": "pre-commit intake, 2026-07-01",
+  "generated": "2026-07-01",
+  "cad_masters": [],
+  "reference_sources": [
+    {
+      "path": "design.md",
+      "format": "design-brief",
+      "sha256": "bff50bfd94cf7c33c364bec9c12d28db3ea4ae184f0330e1c017a2fd0efc4bc9",
+      "authority": "concept_only",
+      "lossy": false,
+      "notes": "Mechanism/gate scaffold; deliberately contains no bell dimension, tuning, or transmission-length values."
+    },
+    {
+      "path": "parametric-design-table.md",
+      "format": "symbolic-design-table",
+      "sha256": "d15efac90c52288b3510b7f50332315e9d397ed3f1c47e8c16e4a9d7fd075fc9",
+      "authority": "pending_measurement",
+      "lossy": false,
+      "notes": "Symbolic relationships only; no absolute dimension, load, mass, or tuning value is supplied."
+    },
+    {
+      "path": "wolfram/carillon-wolfram-model.wl",
+      "format": "wolfram-source",
+      "sha256": "9e3f0709e0ea6cb2224f7dd1f205596cbd2eca5c8f1f1bc1586d9bc7d9ec5634",
+      "authority": "reference_only",
+      "lossy": false,
+      "notes": "Source-only, not executed; symbolic estimate placeholders."
+    },
+    {
+      "path": "carillon-starter.wl",
+      "format": "wolfram-source",
+      "sha256": "14afaec5857b7a039436feef9236c5626c3187ce6febfa130a7ddd187e870282",
+      "authority": "reference_only",
+      "lossy": false,
+      "notes": "Thin Wolfram starter entrypoint."
+    }
+  ],
+  "notes": "No CAD master exists for this product. design.md and parametric-design-table.md explicitly withhold bell count/profile, transmission length, and tower/frame load values pending foundry/tuner and structural-engineering review (V5 honesty rule forbids inventing those numbers to seed a parametric master). Stage 0 intake records the concept-level design intent only; Gate A (Alpha shop compile) cannot run without a CAD master and is not started."
+}

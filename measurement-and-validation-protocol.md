@@ -2,7 +2,7 @@
 
 # Measurement And Validation Protocol
 
-Status: L3-candidate planning protocol. No measurement in this document is
+Status: L2 (deepened, not promoted) planning protocol. No measurement in this document is
 fabrication authority until a value is recorded with source, instrument, method,
 date, reviewer, and uncertainty.
 
